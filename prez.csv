@@ -1,0 +1,48 @@
+LastName,DOB,DOD,State,Party,Occupation,Began,Ended,Assassinated,Religion,Military,Terms_GT_1,Pres_During_War,Was_Veep,Age_Took_Office,Age_At_Death
+Washington,1732,1799,Virginia,Independent,Planter,1789,1797,FALSE,Episcopalian,Yes,Yes,No,No,57,67
+J_Adams,1735,1826,Massachusetts,Federalist,Lawyer,1797,1801,FALSE,Unitarian,No,No,No,Yes,61,90
+Jefferson,1743,1826,Virginia,Democratic-Republican,Planter,1801,1809,FALSE,None,Yes,Yes,No,Yes,57,83
+Madison,1751,1836,Virginia,Democratic-Republican,Planter,1809,1817,FALSE,Episcopalian,Yes,Yes,Yes,No,57,85
+Monroe,1758,1831,Virginia,Democratic-Republican,Planter,1817,1825,FALSE,Episcopalian,Yes,Yes,No,No,58,73
+JQ_Adams,1767,1848,Massachusetts,Democratic-Republican/National Republican,Lawyer,1825,1829,FALSE,Unitarian,No,No,No,No,57,80
+Jackson,1767,1845,Tennessee,Democratic,Lawyer,1829,1837,FALSE,Presbyterian,Yes,Yes,No,No,61,78
+Van Buren,1782,1862,New York,Democratic,Lawyer,1837,1841,FALSE,Dutch Reformed,No,No,No,Yes,54,79
+W_Harrison,1773,1841,Ohio,Whig,Lawyer,1841,1841,FALSE,Episcopalian,Yes,No,No,No,68,68
+Tyler,1790,1862,Virginia,Whig,Lawyer,1841,1845,FALSE,Episcopalian,Yes,No,No,Yes,51,71
+Polk,1795,1849,Tennessee,Democratic,Lawyer,1845,1849,FALSE,Methodist,Yes,No,Yes,No,49,53
+Taylor,1784,1850,Louisiana,Whig,Military,1849,1850,FALSE,Episcopalian,Yes,No,No,No,64,65
+Fillmore,1800,1874,New York,Whig,Lawyer,1850,1853,FALSE,Unitarian,Yes,No,No,Yes,50,74
+Pierce,1804,1869,New Hampshire,Democratic,Lawyer,1853,1857,FALSE,Episcopalian,Yes,No,No,No,48,64
+Buchanan,1791,1868,Pennsylvania,Democratic,Lawyer,1857,1861,FALSE,Presbyterian,Yes,No,No,No,65,77
+Lincoln,1809,1865,Illinois,Republican,Lawyer,1861,1865,TRUE,None,Yes,Yes,Yes,No,52,56
+A_Johnson,1808,1875,Tennessee,Democratic/National Union,Tailor,1865,1869,FALSE,None,Yes,No,No,Yes,56,66
+Grant,1822,1885,Ohio,Republican,Military,1869,1877,FALSE,Methodist,Yes,Yes,No,No,46,63
+Hayes,1822,1893,Ohio,Republican,Lawyer,1877,1881,FALSE,None,Yes,No,No,No,54,70
+Garfield,1831,1881,Ohio,Republican,Minister,1881,1881,TRUE,Disciples of Christ,Yes,No,No,No,49,49
+Arthur,1830,1886,New York,Republican,Lawyer,1881,1885,FALSE,Episcopalian,Yes,No,No,Yes,50,56
+Cleveland,1837,1908,New York,Democratic,Lawyer,1885,1889,FALSE,Presbyterian,No,Yes,No,No,47,71
+B_Harrison,1833,1901,Indiana,Republican,Court reporter,1889,1893,FALSE,Presbyterian,Yes,No,No,No,55,67
+Cleveland,1837,1908,New York,Democratic,Lawyer,1893,1897,FALSE,Presbyterian,No,Yes,No,No,55,71
+McKinley,1843,1901,Ohio,Republican,Lawyer,1897,1901,TRUE,Methodist,Yes,Yes,Yes,No,54,58
+T_Roosevelt,1858,1919,New York,Republican,Historian,1901,1909,FALSE,Dutch Reformed,Yes,Yes,No,Yes,42,60
+Taft,1857,1930,Ohio,Republican,Lawyer,1909,1913,FALSE,Unitarian,No,No,No,No,51,72
+Wilson,1856,1924,New Jersey,Democratic,Academic,1913,1921,FALSE,Presbyterian,No,Yes,Yes,No,56,67
+Harding,1865,1923,Ohio,Republican,Journalist,1921,1923,FALSE,Baptist,No,No,No,No,55,57
+Coolidge,1872,1933,Massachusetts,Republican,Lawyer,1923,1929,FALSE,Congregationalist,No,Yes,No,Yes,51,60
+Hoover,1874,1964,Iowa,Republican,Businessman,1929,1933,FALSE,Quaker,No,No,No,No,54,90
+F_Roosevelt,1882,1945,New York,Democratic,Lawyer,1933,1945,FALSE,Episcopalian,No,Yes,Yes,No,51,63
+Truman,1884,1972,Missouri,Democratic,Farmer,1945,1953,FALSE,Baptist,Yes,No,Yes,Yes,60,88
+Eisenhower,1890,1969,Texas,Republican,Military,1953,1961,FALSE,Presbyterian,Yes,Yes,Yes,No,62,78
+Kennedy,1917,1963,Massachusetts,Democratic,Journalist,1961,1963,TRUE,Roman Catholic,Yes,No,Yes,No,43,46
+L_Johnson,1908,1973,Texas,Democratic,Teacher,1963,1969,FALSE,Disciples of Christ,Yes,Yes,Yes,Yes,55,64
+Nixon,1913,1994,California,Republican,Lawyer,1969,1974,FALSE,Quaker,Yes,Yes,Yes,Yes,56,81
+Ford,1913,2006,Michigan,Republican,Lawyer,1974,1977,FALSE,Episcopalian,Yes,No,No,Yes,61,93
+Carter,1924,2024,Georgia,Democratic,Farmer,1977,1981,FALSE,Baptist,Yes,No,No,No,52,100
+Reagan,1911,2004,California,Republican,Actor,1981,1989,FALSE,Presbyterian,Yes,Yes,No,No,69,93
+GHW_Bush,1924,2018,Texas,Republican,Businessman,1989,1993,FALSE,Episcopalian,Yes,No,Yes,Yes,64,94
+Clinton,1946,NA,Arkansas,Democratic,Lawyer,1993,2001,FALSE,Baptist,No,Yes,No,No,46,NA
+GW_Bush,1946,NA,Texas,Republican,Businessman,2001,2009,FALSE,Methodist,Yes,Yes,Yes,No,54,NA
+Obama,1961,NA,Illinois,Democratic,Lawyer,2009,2017,FALSE,None,No,Yes,Yes,No,47,NA
+Trump,1946,NA,New York,Republican,Businessman,2017,2021,FALSE,None,No,No,Yes,No,70,NA
+Biden,1942,NA,Delaware,Democratic,Lawyer,2021,2025,FALSE,Roman Catholic,No,No,Yes,Yes,78,NA
+Trump,1946,NA,New York,Republican,Businessman,2025,,FALSE,None,No,Yes,Yes,No,78,NA
